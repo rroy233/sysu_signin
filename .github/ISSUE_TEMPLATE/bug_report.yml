@@ -32,6 +32,22 @@ body:
         - Windows
         - macOS
         - Linux
+        - iOS
+        - Android
+    validations:
+      required: true
+
+  - type: dropdown
+    attributes:
+      label: Deployment / 部署方式
+      description: |
+        How are you accessing the app?
+        你是如何访问本应用的？
+      multiple: false
+      options:
+        - "Vercel (official deployment / 官方部署)"
+        - "Self-hosted (own Vercel / 自部署)"
+        - "Local dev / 本地开发 (bun run dev)"
     validations:
       required: true
 
